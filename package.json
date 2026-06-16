@@ -1,0 +1,34 @@
+{
+  "name": "qrcode-ecommerce-cli",
+  "version": "1.0.0",
+  "description": "Gerador de QR Codes personalizado para e-commerces executado diretamente no terminal com Node.js.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check"
+  },
+  "keywords": [
+    "nodejs",
+    "cli",
+    "qrcode",
+    "ecommerce",
+    "terminal",
+    "dio"
+  ],
+  "author": "Mark Frank",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.0.0",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.4"
+  }
+}
